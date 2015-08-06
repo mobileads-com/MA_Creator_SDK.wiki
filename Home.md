@@ -11,7 +11,7 @@ There are a few requirements to follow in order to build the component for Mobil
 
 Firstly, you will have to understand our basic ad templates. Our ad is made up of up to maximum 4 tabs. So each tabs can contain the same component. So when you are building the creator, please note that the tab #ID is important to differentiate which tab you are in.
 
-![MobileAds 320x480 Template](http://i.imgur.com/TTpHewO.png)
+![MobileAds 320x250 Template](http://i.imgur.com/TTpHewO.png)
 
 ## Directory Structure
 
@@ -188,6 +188,18 @@ this.sdk.loadCss('https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.
 ```
 
 And this conclude the basic knowledge in creating MobileAds Component Creator. 
+
+## How To Test?
+
+[Creator Test Page](http://panel.mobileads.com/)
+
+![MobileAds Creator Test Page](http://i.imgur.com/h4TOwg4.png)
+
+1. Host your file in anywhere you like
+2. Paste your url link in the first input
+3. Input your component app name
+4. Input your data structue to test, default data
+5. Run
 
 ## Questions? Feedbacks?
 
